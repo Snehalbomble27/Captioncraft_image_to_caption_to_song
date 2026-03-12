@@ -84,5 +84,5 @@ https://drive.google.com/drive/folders/1gXiDi55rXVK7GFpPEVCjoWDf4Gei_i6o?usp=sha
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/captioncraft.git
-cd captioncraft
+git clone https://github.com/Snehalbomble27/Captioncraft_image_to_caption_to_song.git
+cd Captioncraft_image_to_caption_to_song
